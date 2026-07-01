@@ -1,0 +1,26 @@
+:root {
+  --bg: #0f172a; --surface: #1e293b; --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); display: grid; grid-template-columns: 1fr 280px; min-height: 100vh; }
+.header { grid-column: 1 / -1; padding: 24px 32px; border-bottom: 1px solid #334155; }
+.header p { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+.main { padding: 24px 32px; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 16px; }
+.toolbar input { flex: 1; min-width: 200px; padding: 10px 14px; border-radius: 8px; border: 1px solid #475569; background: var(--surface); color: var(--text); }
+.btn { padding: 8px 14px; border: 1px solid #475569; background: var(--surface); color: var(--text); border-radius: 8px; cursor: pointer; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; }
+.tag { padding: 6px 12px; border-radius: 999px; border: 1px solid #475569; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; }
+.tag--active { background: var(--accent); color: #0f172a; border-color: var(--accent); }
+.url-display { font-size: 12px; color: var(--muted); margin-bottom: 20px; word-break: break-all; }
+.url-display code { color: var(--accent); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.card { background: var(--surface); padding: 16px; border-radius: 10px; border: 1px solid #334155; }
+.card__tag { font-size: 11px; color: var(--accent); margin-bottom: 6px; }
+.pagination { display: flex; gap: 6px; margin-top: 24px; }
+.page-btn { width: 36px; height: 36px; border: 1px solid #475569; background: var(--surface); color: var(--text); border-radius: 6px; cursor: pointer; }
+.page-btn--active { background: var(--accent); color: #0f172a; border-color: var(--accent); }
+.debug { padding: 20px; background: #020617; border-left: 1px solid #334155; font-size: 11px; }
+.debug h3 { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+.debug pre { color: #64748b; white-space: pre-wrap; }
+@media (max-width: 800px) { body { grid-template-columns: 1fr; } .debug { display: none; } }

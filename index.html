@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insights URL State — Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Insights Hub</h1>
+    <p>URL как source of truth: поиск, теги, пагинация, responsive perPage</p>
+  </header>
+
+  <main class="main">
+    <div class="toolbar">
+      <input type="search" id="search" placeholder="Поиск статей…" aria-label="Поиск">
+      <button type="button" id="clear-search" class="btn">Очистить</button>
+      <div class="tags" id="tags" role="tablist"></div>
+    </div>
+
+    <p class="url-display">URL: <code id="url-display"></code></p>
+
+    <div class="grid" id="grid"></div>
+
+    <nav class="pagination" id="pagination" aria-label="Пагинация"></nav>
+  </main>
+
+  <aside class="debug">
+    <h3>State log</h3>
+    <pre id="log"></pre>
+  </aside>
+
+  <script src="js/mock-posts.js"></script>
+  <script src="js/url-filter-state.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
